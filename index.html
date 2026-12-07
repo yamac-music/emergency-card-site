@@ -1,36 +1,65 @@
 <!doctype html>
 <html lang="ja">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
     <title>もしもの救急カード</title>
-    <meta name="description" content="持病・お薬・緊急連絡先を入れるだけで、ロック画面の壁紙と、財布・冷蔵庫用の救急カードを作れる iPhone アプリ。" />
-    <link rel="icon" href="icon.png" />
+    <meta content="持病・お薬・緊急連絡先を入れるだけで、ロック画面の壁紙と、財布・冷蔵庫用の救急カードを作れる iPhone アプリ。" name="description"/>
+    <link href="icon.png" rel="icon"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="dads/dads-tokens.css" />
+    <link rel="stylesheet" href="dads/dads-global.css" />
+    <link rel="stylesheet" href="dads/heading.css" />
+    <link rel="stylesheet" href="dads/list.css" />
+    <link rel="stylesheet" href="dads/page.css" />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <header>
-      <p class="app-name"><img src="icon.png" alt="" />もしもの救急カード</p>
-      <h1>1回の入力で、壁紙と救急カードを</h1>
+    <header class="x-header">
+      <div class="x-container x-header__inner">
+        <a class="x-header__name" href="./"><img class="x-header__icon" src="icon.png" alt="" />もしもの救急カード</a>
+        <nav aria-label="ページ">
+          <ul class="x-header__nav">
+          <li><a href="support.html">サポート</a></li>
+          <li><a href="privacy.html">プライバシーポリシー</a></li>
+          </ul>
+        </nav>
+      </div>
     </header>
     <main>
-      <section>
-        <p>持病・飲んでいる薬・アレルギー・かかりつけ病院・緊急連絡先を一度入れるだけで、もしものときに役立つ3つのものを作れる iPhone アプリです。</p>
-        <ul>
-          <li>ロック画面の壁紙：好きな写真の上に、救急隊に伝えたい情報を重ねます。家族の電話番号は、初めは載せない設定です</li>
-          <li>財布用・冷蔵庫用の救急カード：家庭のプリンタで刷れる A4 の PDF を作ります。財布用は折ると名刺の大きさになります</li>
-          <li>メディカル ID の設定：iPhone の「ヘルスケア」のメディカル ID を3つの手順で設定できます</li>
-        </ul>
-        <dl>
-          <dt>動作環境</dt><dd>iOS 17 以降の iPhone</dd>
-          <dt>料金</dt><dd>無料（壁紙・メディカル ID の設定）。App 内課金（¥600 の買い切り）で、救急カードの印刷と家族の分の登録が使えます。毎月の引き落としはありません</dd>
-        </dl>
-        <p>入れた情報は iPhone の中だけに保存し、外部には送りません。広告もありません。</p>
-        <p><a href="support.html">サポート</a> ・ <a href="privacy.html">プライバシーポリシー</a></p>
+      <section class="x-section" data-bg="key">
+        <div class="x-container x-hero">
+          <img class="x-hero__icon" src="icon.png" alt="" />
+          <div class="x-stack" data-gap="16">
+            <h1 class="x-hero__title">1回の入力で、<wbr />壁紙と救急カードを</h1>
+            <p class="x-hero__lead x-prose">持病・飲んでいる薬・アレルギー・かかりつけ病院・緊急連絡先を一度入れるだけで、もしものときに役立つ3つのものを作れる iPhone アプリです。</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="x-section">
+        <div class="x-container x-stack" data-gap="40">
+          <ul class="x-features x-grid">
+            <li class="x-panel x-col-4">ロック画面の壁紙：好きな写真の上に、救急隊に伝えたい情報を重ねます。家族の電話番号は、初めは載せない設定です</li>
+            <li class="x-panel x-col-4">財布用・冷蔵庫用の救急カード：家庭のプリンタで刷れる A4 の PDF を作ります。財布用は折ると名刺の大きさになります</li>
+            <li class="x-panel x-col-4">メディカル ID の設定：iPhone の「ヘルスケア」のメディカル ID を3つの手順で設定できます</li>
+          </ul>
+
+          <dl class="x-facts x-prose">
+            <div><dt>動作環境</dt><dd>iOS 17 以降の iPhone</dd></div>
+            <div><dt>料金</dt><dd>無料（壁紙・メディカル ID の設定）。App 内課金（¥600 の買い切り）で、救急カードの印刷と家族の分の登録が使えます。毎月の引き落としはありません</dd></div>
+          </dl>
+
+          <p class="x-note">入れた情報は iPhone の中だけに保存し、外部には送りません。広告もありません。</p>
+        </div>
       </section>
     </main>
-    <footer>
-      <p>© YamaC</p>
+    <footer class="x-footer">
+      <div class="x-container x-stack" data-gap="8">
+        <p>© YamaC</p>
+      </div>
     </footer>
   </body>
 </html>

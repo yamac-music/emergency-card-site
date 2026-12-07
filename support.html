@@ -1,42 +1,78 @@
 <!doctype html>
 <html lang="ja">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
     <title>サポート | もしもの救急カード</title>
-    <link rel="icon" href="icon.png" />
+    <link href="icon.png" rel="icon"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="dads/dads-tokens.css" />
+    <link rel="stylesheet" href="dads/dads-global.css" />
+    <link rel="stylesheet" href="dads/heading.css" />
+    <link rel="stylesheet" href="dads/list.css" />
+    <link rel="stylesheet" href="dads/page.css" />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <header>
-      <p class="app-name"><a href="./"><img src="icon.png" alt="" />もしもの救急カード</a></p>
-      <h1>サポート</h1>
+    <header class="x-header">
+      <div class="x-container x-header__inner">
+        <a class="x-header__name" href="./"><img class="x-header__icon" src="icon.png" alt="" />もしもの救急カード</a>
+        <nav aria-label="ページ">
+          <ul class="x-header__nav">
+          <li><a href="support.html" aria-current="page">サポート</a></li>
+          <li><a href="privacy.html">プライバシーポリシー</a></li>
+          </ul>
+        </nav>
+      </div>
     </header>
     <main>
-      <section>
-        <h2>よくある質問</h2>
-        <h3>作った壁紙をロック画面にするには？</h3>
-        <p>「写真に保存」の後、「写真」アプリでその壁紙を開き、共有ボタン →「壁紙に設定」を選んでください。</p>
-        <h3>壁紙に家族の電話番号が出ません</h3>
-        <p>落としたときに番号を見られないよう、初めは載せない設定です。壁紙の画面の「親族の連絡先を載せる」をオンにすると載ります。家族への連絡は、ロックを解除しなくても見られる「メディカル ID」に入れておくのがおすすめです。</p>
-        <h3>文字をもっと大きくできますか？</h3>
-        <p>ホームの右上の歯車のボタンを押し、大きいほうの「あ」を選んでください。</p>
-        <h3>財布用カードはどう刷りますか？</h3>
-        <p>A4 の紙に、実物の大きさのカードが2枚並びます。点線で切り取り、真ん中の線で折ると名刺の大きさになります。</p>
-        <h3>機種変更をしたら、購入した内容が使えません</h3>
-        <p>ホームの右上の歯車のボタン →「全機能を使う」→「購入を復元する」を押してください。購入に使ったのと同じ Apple アカウントでサインインしている必要があります。入力した情報は新しい iPhone には移りません（iCloud のバックアップから戻した場合を除きます）。</p>
-        <h3>毎月お金がかかりますか？</h3>
-        <p>かかりません。App 内課金は1回だけお支払いいただく買い切りです。自動の更新はありません。</p>
-      </section>
-      <section>
-        <h2>お問い合わせ</h2>
-        <p>不具合の報告やご意見は、次の連絡先までお送りください。</p>
-        <p>メール: contact@yamac-tech.com</p>
-        <p>不具合のときは、iPhone の機種・iOS のバージョン・どの画面で何が起きたかを書いていただけると助かります。</p>
-      </section>
+      <div class="x-container x-prose x-section x-stack" data-gap="64">
+        <div class="dads-heading" data-size="36" data-rule="4"><h1 class="dads-heading__heading">サポート</h1></div>
+
+        <section class="x-stack" data-gap="24">
+          <div class="dads-heading" data-size="28" data-chip><h2 class="dads-heading__heading">よくある質問</h2></div>
+          <div class="x-faq">
+            <div>
+              <h3>作った壁紙をロック画面にするには？</h3>
+              <p>「写真に保存」の後、「写真」アプリでその壁紙を開き、共有ボタン →「壁紙に設定」を選んでください。</p>
+            </div>
+            <div>
+              <h3>壁紙に家族の電話番号が出ません</h3>
+              <p>落としたときに番号を見られないよう、初めは載せない設定です。壁紙の画面の「親族の連絡先を載せる」をオンにすると載ります。家族への連絡は、ロックを解除しなくても見られる「メディカル ID」に入れておくのがおすすめです。</p>
+            </div>
+            <div>
+              <h3>文字をもっと大きくできますか？</h3>
+              <p>ホームの右上の歯車のボタンを押し、大きいほうの「あ」を選んでください。</p>
+            </div>
+            <div>
+              <h3>財布用カードはどう刷りますか？</h3>
+              <p>A4 の紙に、実物の大きさのカードが2枚並びます。点線で切り取り、真ん中の線で折ると名刺の大きさになります。</p>
+            </div>
+            <div>
+              <h3>機種変更をしたら、購入した内容が使えません</h3>
+              <p>ホームの右上の歯車のボタン →「全機能を使う」→「購入を復元する」を押してください。購入に使ったのと同じ Apple アカウントでサインインしている必要があります。入力した情報は新しい iPhone には移りません（iCloud のバックアップから戻した場合を除きます）。</p>
+            </div>
+            <div>
+              <h3>毎月お金がかかりますか？</h3>
+              <p>かかりません。App 内課金は1回だけお支払いいただく買い切りです。自動の更新はありません。</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="x-stack" data-gap="24">
+          <div class="dads-heading" data-size="28" data-chip><h2 class="dads-heading__heading">お問い合わせ</h2></div>
+          <p>不具合の報告やご意見は、次の連絡先までお送りください。</p>
+          <p class="x-mail">メール: <a href="mailto:contact@yamac-tech.com">contact@yamac-tech.com</a></p>
+          <p>不具合のときは、iPhone の機種・iOS のバージョン・どの画面で何が起きたかを書いていただけると助かります。</p>
+        </section>
+      </div>
     </main>
-    <footer>
-      <p><a href="privacy.html">プライバシーポリシー</a> ・ © YamaC</p>
+    <footer class="x-footer">
+      <div class="x-container x-stack" data-gap="8">
+        <p>© YamaC</p>
+      </div>
     </footer>
   </body>
 </html>
